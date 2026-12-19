@@ -1,9 +1,0 @@
-Copy this into a new file inside the _posts folder.
-File name format:  YYYY-MM-DD-short-title.md   (example: 2027-01-05-on-flat-minima.md)
-
----
-layout: post
-title: Your title here
----
-
-Your text here. Inline math: $$x^2$$. Display math: its own paragraph between $$ and $$.
